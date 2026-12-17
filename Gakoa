@@ -1,0 +1,5 @@
+Gakoa sortu
+ssh-keygen -t ed25519 -C "jon-zalbide-dabouza"
+SSH Gakoa ikusi
+cat ~/.ssh/id_ed25519.pub
+Gakoa Sartu makina birtualean
